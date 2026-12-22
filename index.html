@@ -10,19 +10,15 @@
 <body>
 <nav class="topo"><a href="#inicio">Início</a>
 <details><summary>Apostilas ▾</summary><div><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#conduta">Conduta</a></div></details>
-<details><summary>Operações ▾</summary><div><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a></div></details>
-<a href="#patentes">Patentes</a><a href="#grupos">Companhias</a><a class="entrar" href="#prova">Fazer prova</a></nav>
+<details><summary>Operações ▾</summary><div><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#sequestro">Sequestro</a></div></details>
+<a href="#simulador">Simulador</a><a href="#regras">Regras</a><a href="#patentes">Hierarquia</a><a href="#grupos">Companhias</a><a class="entrar" href="#prova">Fazer prova</a></nav>
 <header id="inicio"><h1>Exército da<br>Cidade Grande</h1>
-<div class="carrossel"><a class="slide" href="#radio"><b>Apostila de modulação</b><span>Fale curto no rádio</span><em>Clique aqui</em></a><a class="slide" href="#paraquedas" hidden><b>Curso de paraquedismo</b><span>Treine o salto no simulador</span><em>Clique aqui</em></a><a class="slide" href="#prova" hidden><b>Prova do recruta</b><span>5 perguntas, mínimo 4 acertos</span><em>Clique aqui</em></a><button id="ant" aria-label="Anterior">←</button><button id="prox" aria-label="Próximo">→</button></div></header>
+<div class="carrossel"><a class="slide" href="#radio"><b>Apostila de modulação</b><span>Fale curto no rádio</span><em>Clique aqui</em></a><a class="slide" href="#paraquedas" hidden><b>Curso de paraquedismo</b><span>Treine o salto no simulador</span><em>Clique aqui</em></a><a class="slide" href="#prova" hidden><b>Prova do recruta</b><span>6 perguntas, mínimo 5 acertos</span><em>Clique aqui</em></a><button id="ant" aria-label="Anterior">←</button><button id="prox" aria-label="Próximo">→</button></div></header>
 <div class="largura" id="grupos"><h2 class="titulo">Companhias</h2>
 <p class="caixa">Amplie sua formação no EB. Cada especialidade abre caminho para novas convocações e promoções.</p>
 <div class="cards"><a class="card" href="#patrulha"><h3>Patrulhamento</h3><p>Saída, funções na viatura e regras da base.</p></a><a class="card" href="#paraquedas"><h3>Paraquedistas</h3><p>Salto autorizado, altura e pouso.</p></a><a class="card" href="#tiro"><h3>Atiradores</h3><p>Cobertura, pixel de parede e reflexo.</p></a></div>
-<div class="colunas"><aside><h2>Navegação rápida</h2><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#patentes">Patentes</a><a href="#prova">Prova</a></aside><main>
-<section id="radio">
-<h2>Modulação</h2>
-<p>Ordem da mensagem: quem chama, quem é chamado, mensagem e confirmação. Seja curto e nunca corte uma prioridade.</p>
-<blockquote>“QAP Central, Cabo Silva, iniciando código ZERO, qualquer QRR ou QRU, jogar o QTH na rede, QSL?”</blockquote>
-<label for="placa">Digite uma placa ou nome para soletrar no rádio</label>
+<div class="colunas"><aside><h2>Navegação rápida</h2><a href="#simulador">▶ Simulador</a><a href="#regras">Regras internas</a><a href="#sequestro">Sequestro</a><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#patentes">Hierarquia</a><a href="#prova">Prova</a></aside><main>
+<section id="regras"><h2>Regras internas</h2><p>Leitura obrigatória para toda a guarnição.</p><h3>🚫 Proibições</h3><ul class="regras"><li>Patrulhar sozinho: pelo menos um Cabo na viatura.</li><li>Puxar motos, helicópteros e aviões sem curso.</li><li>Deixar o portão aberto ao entrar ou sair. <b>Punição: advertência.</b></li><li>Brincadeiras de tiro ou atropelamento, dentro e fora do EB. <b>Punição: advertência e/ou rebaixamento.</b></li></ul><h3>✅ Obrigações</h3><ul class="regras"><li>Sem farda ou viatura, identifique-se e module na rádio antes de adentrar o perímetro.</li><li>Respeite a hierarquia. Em desentendimento, procure o Alto-Comando ou superiores da PE.</li><li>Respeite todos da guarnição. Seja o exemplo e mostre que merece a honraria máxima.</li><li>Viu algo errado? Registre e procure um superior. Não fique quieto!</li></ul></section><section id="simulador"><h2>Simulador de ocorrências</h2><p>Escolha uma ocorrência e responda pelo rádio.</p><div id="casos"></div><div id="log" aria-live="polite"></div><div id="opcoes"></div></section><section id="radio"><h2>Modulação</h2><ul class="regras"><li>Pense antes de falar e seja curto.</li><li>Aperte o botão, espere um segundo e fale.</li><li>Não interrompa outra transmissão, salvo em prioridade.</li><li>Rádio não é lugar de conversa, brincadeira ou discussão.</li><li>Em prioridade, os demais ficam em silêncio até a liberação.</li><li><b>Estrutura:</b> quem chama, quem é chamado, mensagem e confirmação.</li></ul><h3>Entrada em serviço</h3><blockquote>“QAP Central, iniciando código ZERO, qualquer QRR ou QRU, jogar o QTH na rede, QSL?”</blockquote><h3>Abordagem</h3><blockquote>“QAP Central, unidade em abordagem a um sedã preto, dois ocupantes, QTH praça central. QSL?”</blockquote><h3>Perseguição</h3><blockquote>“Prioridade! Unidade em acompanhamento a moto vermelha, QTI sentido porto, um ocupante armado. Solicito apoio.”</blockquote><h3>Militar ferido</h3><blockquote>“Prioridade! Militar ferido, QTH ponte sul. Solicito apoio e resgate imediato.”</blockquote><h3>Encerramento</h3><blockquote>“Central, unidade, QRT. Bom serviço a todos.”</blockquote><label for="placa">Digite uma placa ou nome para soletrar no rádio</label>
 <input id="placa" placeholder="Ex.: BRA2X" maxlength="20">
 <output id="fonetico" aria-live="polite">Aguardando transmissão…</output>
 </section>
@@ -34,30 +30,20 @@
 <ul id="lista"></ul>
 </section>
 
-<section id="patrulha">
-<h2>Patrulha</h2>
-<div class="grade">
-<div><h3>Saída</h3><p>Mínimo de um Cabo na viatura. Avise no rádio a equipe e o destino.</p></div>
-<div><h3>Funções</h3><p>Motorista dirige, o encarregado modula e decide, os demais observam os lados e a retaguarda.</p></div>
-<div><h3>Base</h3><p>Feche o portão ao passar. Sem farda ou viatura, identifique-se no rádio antes de entrar.</p></div>
-<div><h3>Veículos</h3><p>Motos, helicópteros e aviões somente com curso.</p></div>
-</div>
-</section>
+<section id="patrulha"><h2>Patrulha</h2><ul class="regras"><li>Nunca patrulhe sozinho: sempre em dupla ou mais, com pelo menos um Cabo na viatura.</li><li>Entre e saia de serviço avisando no rádio.</li><li>Motos, helicópteros e aviões somente com curso.</li><li>Feche o portão ao entrar ou sair da base.</li><li>Não use viatura ou armamento fora de serviço.</li></ul></section>
 
-<section id="abordagem">
-<h2>Abordagem</h2>
-<ol>
-<li>Informe QTH, veículo e número de suspeitos.</li>
-<li>Posicione a viatura como cobertura. Um fala, os outros fazem a segurança.</li>
-<li>“Exército! Parado! Mãos onde eu possa ver!”</li>
-<li>Informe o motivo, reviste com /me e pergunte com /do.</li>
-<li>Consulte o documento. Libere ou dê voz de prisão.</li>
-</ol>
-<h3>Aviso de direitos</h3>
-<blockquote>“Você tem o direito de permanecer calado. Tudo o que disser poderá ser usado contra você. Você tem direito a um advogado e à assistência da sua família, e de saber quem está efetuando a sua prisão. Entendeu os seus direitos?”</blockquote>
-</section>
+<section id="abordagem"><h2>Abordagem</h2><h3>Antes de abordar</h3><ul class="regras"><li>Tenha um motivo: infração, denúncia, atitude suspeita ou ordem.</li><li>Informe no rádio o QTH, a descrição e o número de suspeitos.</li><li>Escolha um local seguro e peça apoio se estiver em desvantagem.</li><li><b>Comandante:</b> fala e decide. Só uma pessoa dá ordens.</li><li><b>Segurança:</b> mantém a cobertura e observa o entorno.</li></ul><h3>A pé</h3><ol><li>“Exército! Parado! Mãos onde eu possa ver!”</li><li>“Vire de costas e coloque as mãos na cabeça.”</li><li>Informe o motivo da abordagem.</li><li>Reviste mantendo o padrão operacional.</li><li>Peça informações sobre o indivíduo.</li><li>Libere com explicação ou dê voz de prisão.</li></ol><h3>Veicular</h3><ol><li>Acione giroflex e sirene e ordene a parada.</li><li>Pare atrás, levemente deslocado, para servir de proteção.</li><li>Mande os ocupantes descerem um por vez.</li><li>Reviste os ocupantes e depois o veículo.</li></ol><h3>Alto risco</h3><p>Aguarde apoio, use a viatura como cobertura, comande à distância com o suspeito vindo de costas e só se aproxime com cobertura.</p><h3>Uso progressivo da força</h3><div class="rolar"><table><tr><th>Nível</th><th>Situação</th><th>Resposta</th></tr><tr><td>1. Presença</td><td>Cooperação</td><td>Farda e postura</td></tr><tr><td>2. Verbalização</td><td>Dúvida ou resistência leve</td><td>Ordens claras</td></tr><tr><td>3. Controle físico</td><td>Resistência passiva</td><td>Imobilizar e algemar</td></tr><tr><td>4. Menor potencial ofensivo</td><td>Agressão sem arma de fogo</td><td>Taser ou cassetete</td></tr><tr><td>5. Força letal</td><td>Risco real e imediato à vida</td><td>Arma de fogo</td></tr></table></div><p>Fuga, sozinha, não justifica disparo. Volte ao nível mais baixo quando o risco acabar.</p><h3>Perseguição</h3><ul class="regras"><li>A primeira viatura acompanha; a segunda comunica e apoia.</li><li>Informe QTH, sentido, veículo, ocupantes e armas a cada mudança.</li><li>Não colida de propósito (VDM). Disparo em veículo só quando evoluir para código 5.</li><li>Encerre se o comando mandar ou se o risco for alto demais.</li></ul><h3>Lei de Miranda</h3><blockquote>“Você está sendo preso(a) pelo Exército da Cidade Grande. Você tem o direito de permanecer calado, tudo que disser pode e será usado contra você no tribunal. Você tem direito a uma ligação de 7 minutos monitorada, a um advogado e a um copo de água. Você entendeu os direitos que acabei de falar?”</blockquote><h3>Sequência da prisão</h3><ol><li>Voz de prisão com o motivo.</li><li>Algemas.</li><li>Leitura dos direitos.</li><li>Revista completa e apreensão de itens ilícitos.</li><li>Condução ao batalhão ou delegacia.</li><li>Atendimento médico, se houver ferimento.</li><li>Chamada de advogado.</li><li>Registro e pena conforme a tabela do servidor.</li></ol><h3>Relatório de ocorrência</h3><pre>Data e hora (QTR):
+Local (QTH):
+Oficial responsável pela prisão:
+Equipe:
+Suspeito(s) e ID:
+Crime(s):
+Itens apreendidos:
+Direitos lidos: (sim/não)
+Resumo dos fatos:
+Provas (print ou vídeo):</pre></section>
 
-<section id="paraquedas">
+<section id="sequestro"><h2>Regras de sequestro</h2><p><b>Somente em horário de assalto.</b></p><ul class="regras"><li><b>Bandidos:</b> mínimo 5, sem limite.</li><li><b>Polícia:</b> máximo de 4 a mais que os bandidos.</li><li>Proibido dar voz de sequestro com menos de 5 integrantes no comboio.</li><li><b>Resgate máximo:</b> 600.000, não importa o número de sequestrados.</li></ul></section><section id="paraquedas">
 <h2>Paraquedismo</h2>
 <p>Salte só com autorização e curso. Combine o ponto de pouso, abra com folga e avise ao tocar o solo. As teclas variam por servidor: confira as suas antes.</p>
 <div class="salto">
@@ -84,18 +70,7 @@
 <div id="estande"><button id="alvo" aria-label="Alvo" hidden></button></div>
 </section>
 
-<section id="conduta">
-<h2>Conduta</h2>
-<ul class="regras">
-<li><b>RDM:</b> matar sem motivo de RP.</li>
-<li><b>VDM:</b> usar veículo como arma.</li>
-<li><b>Metagaming:</b> usar informação de fora do jogo.</li>
-<li><b>Powergaming:</b> forçar ação sem chance de reação.</li>
-<li><b>Amor à vida:</b> valorize a vida do personagem.</li>
-<li><b>Hierarquia:</b> respeite e leve conflitos ao Alto-Comando ou à PE.</li>
-<li><b>Denúncia:</b> registre o que viu de errado e procure um superior.</li>
-</ul>
-</section>
+<section id="conduta"><h2>Conduta</h2><ul class="regras"><li>Farda completa e correta durante o serviço.</li><li>Linguagem formal, sem xingamentos ou provocações.</li><li>Proibido corrupção e abuso de autoridade.</li></ul><h3>Regras de RP</h3><div class="rolar"><table><tr><th>Termo</th><th>O que é</th><th>Exemplo proibido</th></tr><tr><td>RDM</td><td>Matar sem motivo de RP</td><td>Atirar em quem só passou pela rua</td></tr><tr><td>VDM</td><td>Usar veículo como arma</td><td>Atropelar um suspeito</td></tr><tr><td>Metagaming</td><td>Usar informação de fora do jogo</td><td>Ir até alguém porque viu na live</td></tr><tr><td>Powergaming</td><td>Forçar ação ou fazer o impossível</td><td>“/me algema” sem chance de reação</td></tr><tr><td>Amor à vida</td><td>Valorizar a vida do personagem</td><td>Reagir com várias armas apontadas</td></tr><tr><td>Combat log</td><td>Sair do jogo para fugir da cena</td><td>Desconectar na abordagem</td></tr><tr><td>Safe zone</td><td>Área sem confronto</td><td>Tiroteio no hospital</td></tr></table></div></section>
 
 <section id="prova">
 <h2>Prova do recruta</h2>
@@ -103,8 +78,8 @@
 <p id="nota" aria-live="polite"></p>
 <button class="btn" id="refazer">Refazer prova</button>
 </section>
-<section id="patentes"><h2>Patentes</h2><p>Carreira do aluno ao 1º Tenente.</p><ol><li>Aluno</li><li>Soldado</li><li>Cabo</li><li>3º Sargento</li><li>2º Sargento</li><li>1º Sargento</li><li>Subtenente</li><li>Aspirante</li><li>2º Tenente</li><li>1º Tenente</li></ol></section></main></div></div>
-<footer>Material de Estudos Exército Grande RP, sem vínculo com o Exército Brasileiro. As regras do servidor prevalecem.</footer>
+<section id="patentes"><h2>Hierarquia</h2><div class="rolar"><table><tr><th>Grupo</th><th>Patentes</th></tr><tr><td>Praças</td><td>Recruta, Soldado, Cabo</td></tr><tr><td>Graduados</td><td>3º, 2º e 1º Sargento, Subtenente</td></tr><tr><td>Oficiais subalternos</td><td>Aspirante, 2º Tenente, 1º Tenente</td></tr><tr><td>Intermediários e superiores</td><td>Capitão, Major, Tenente-Coronel, Coronel</td></tr><tr><td>Alto Comando</td><td>Subcomando e Comando</td></tr></table></div><ul class="regras"><li>Comanda o militar de maior patente presente, salvo se delegar.</li><li>Trate superiores por “Senhor” ou “Senhora” e a patente.</li><li>Problema vai primeiro ao superior imediato.</li><li>Ordem ilegal ou contra o servidor não se cumpre: registre e leve ao comando.</li></ul></section></main></div></div>
+<footer>Material de roleplay para GTA RP, sem vínculo com o Exército Brasileiro. As regras do servidor prevalecem.</footer>
 <script src="js/script.js"></script>
 </body>
 </html>

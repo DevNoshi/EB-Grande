@@ -9,7 +9,7 @@ $('placa').oninput = e => {
   $('fonetico').textContent = txt || 'Aguardando transmissão…';
 };
 
-const codigos = [['QAP','Na escuta'],['QRA','Nome do operador'],['QRL','Ocupado'],['QRM','Interferência'],['QRT','Sair do ar'],['QRU','Ocorrência'],['QRV','À disposição'],['QRX','Aguarde'],['QSA','Intensidade do sinal'],['QSL','Entendido'],['QSM','Repita a mensagem'],['QSO','Contato'],['QSP','Ponte, retransmitir'],['QSY','Mudar frequência'],['QTA','Cancelar mensagem'],['QTC','Mensagem'],['QTH','Localização'],['QTI','Destino'],['QTR','Horário']];
+const codigos = [['QAP','Na escuta'],['QRA','Nome do operador'],['QRL','Ocupado'],['QRM','Interferência'],['QRT','Sair do ar'],['QRU','Ocorrência'],['QRV','À disposição'],['QRX','Aguarde'],['QSA','Intensidade do sinal'],['QSL','Entendido'],['QSM','Repita a mensagem'],['QSO','Contato'],['QSP','Ponte, retransmitir'],['QSY','Mudar frequência'],['QTA','Cancelar mensagem'],['QTC','Mensagem'],['QTH','Localização'],['QTI','Destino'],['QTO','Banheiro (informal)'],['QTR','Horário']];
 const limpar = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 function listar(filtro = '') {
   const achados = codigos.filter(c => limpar(c.join(' ')).includes(limpar(filtro)));
@@ -69,11 +69,12 @@ alvo.onclick = () => {
 
 // [pergunta, resposta certa, erradas...]
 const provas = [
-  ['O que significa QTH?','Localização','Horário','Entendido'],
-  ['Qual a patente mínima para patrulhar acompanhado na viatura?','Cabo','Aluno','Capitão'],
-  ['O que é VDM?','Usar veículo como arma','Matar sem motivo','Usar informação de fora'],
-  ['O que fazer ao passar pelo portão da base?','Fechar o portão','Deixar aberto para o apoio','Buzinar e seguir'],
-  ['Viu algo errado na guarnição. E agora?','Registrar e procurar um superior','Resolver no tiro','Ignorar']
+  ['O que significam QAP, QTH, QSL e QRV?','Na escuta, localização, entendido, à disposição','Aguarde, horário, entendido, ocupado','Na escuta, destino, repita, à disposição'],
+  ['Qual a diferença entre RDM e VDM?','RDM é matar sem motivo; VDM é usar veículo como arma','RDM é usar veículo como arma; VDM é matar sem motivo','RDM é sair do jogo; VDM é usar informação externa'],
+  ['Quem dá as ordens na abordagem?','O comandante da abordagem','Todos ao mesmo tempo','Quem chegar por último'],
+  ['O suspeito correu desarmado. Pode atirar?','Não, fuga sozinha não justifica','Sim, sempre','Sim, se for de carro'],
+  ['O que fazer depois de algemar?','Ler os direitos','Liberar o suspeito','Encerrar o serviço'],
+  ['O que é metagaming?','Usar informação de fora do jogo','Forçar uma ação impossível','Matar sem motivo']
 ];
 function prova() {
   let feitas = 0, certas = 0;
@@ -92,7 +93,7 @@ function prova() {
         if (r === certa) certas++;
         else b.className = 'errado';
         [...f.querySelectorAll('button')].find(x => x.textContent === certa).className = 'certo';
-        if (feitas === provas.length) $('nota').textContent = `Você acertou ${certas} de ${provas.length}. ${certas >= 4 ? 'Aprovado!' : 'Revise e tente de novo.'}`;
+        if (feitas === provas.length) $('nota').textContent = `Você acertou ${certas} de ${provas.length}. ${certas >= 5 ? 'Aprovado!' : 'Revise e tente de novo.'}`;
       };
       f.append(b);
     });
@@ -117,4 +118,61 @@ document.addEventListener('click', e => {
   document.querySelectorAll('.topo details').forEach(d => {
     if (!d.contains(e.target) || e.target.tagName === 'A') d.open = false;
   });
+});
+
+// um assunto por vez
+const abas = document.querySelectorAll('main section');
+function mostrarAba() {
+  const pedida = location.hash.slice(1);
+  const valida = [...abas].some(s => s.id === pedida);
+  abas.forEach(s => s.hidden = s.id !== (valida ? pedida : 'simulador'));
+  document.querySelectorAll('aside a').forEach(a => a.classList.toggle('ativo', a.hash === '#' + (valida ? pedida : 'simulador')));
+  if (valida) document.querySelector('.colunas').scrollIntoView();
+}
+addEventListener('hashchange', mostrarAba);
+mostrarAba();
+
+// cada etapa: [situação, resposta certa, resposta errada]
+const ocorrencias = {
+  'Blitz no portão': [
+    ['Um carro sem identificação se aproxima da base e não modulou.', '“Pare! Identifique-se antes de adentrar o perímetro.”', 'Abrir o portão e perguntar depois.'],
+    ['O motorista diz ser militar à paisana.', 'Pedir identificação e confirmar no rádio.', 'Liberar, ele disse que é militar.'],
+    ['Identidade confirmada.', 'Liberar a entrada e fechar o portão.', 'Liberar e deixar o portão aberto para o próximo.']],
+  'Moto em fuga': [
+    ['Moto vermelha foge da abordagem.', '“Prioridade! Em acompanhamento a moto vermelha, QTI sentido porto.”', '“Alguém viu uma moto aí?”'],
+    ['O suspeito não mostra arma.', 'Acompanhar sem atirar e pedir apoio.', 'Atirar no pneu.'],
+    ['Ele cai e se rende.', 'Algemar e ler os direitos.', 'Passar com a viatura por cima.']],
+  'Sequestro': [
+    ['Sequestro anunciado com 5 bandidos.', 'Enviar no máximo 9 policiais.', 'Enviar todos os 20 disponíveis.'],
+    ['Os bandidos pedem 900.000.', 'Informar que o teto é 600.000.', 'Aceitar e pagar.'],
+    ['A negociação está em andamento.', 'Manter um só negociador e a equipe em cobertura.', 'Invadir sem aviso.']]
+};
+function falar(texto, classe = '') {
+  const p = document.createElement('p');
+  p.textContent = texto;
+  p.className = classe;
+  $('log').append(p);
+}
+function etapa(passos, i, erros) {
+  $('opcoes').innerHTML = '';
+  if (i === passos.length) return falar(`Central: ocorrência encerrada com ${erros} erro(s). ${erros ? 'Treine de novo.' : 'Excelente trabalho, QSL!'}`);
+  const [situacao, certa, errada] = passos[i];
+  falar('Central: ' + situacao);
+  [certa, errada].sort(() => Math.random() - .5).forEach(r => {
+    const b = document.createElement('button');
+    b.textContent = r;
+    b.onclick = () => {
+      falar('Você: ' + r, 'eu');
+      if (r !== certa) falar('Instrutor: o correto é ' + certa);
+      etapa(passos, i + 1, erros + (r !== certa));
+    };
+    $('opcoes').append(b);
+  });
+}
+Object.entries(ocorrencias).forEach(([nome, passos]) => {
+  const b = document.createElement('button');
+  b.className = 'btn';
+  b.textContent = nome;
+  b.onclick = () => { $('log').innerHTML = ''; etapa(passos, 0, 0); };
+  $('casos').append(b);
 });
