@@ -101,3 +101,20 @@ function prova() {
 }
 $('refazer').onclick = prova;
 prova();
+
+const slides = document.querySelectorAll('.slide');
+let atual = 0;
+function girar(passo) {
+  slides[atual].hidden = true;
+  atual = (atual + passo + slides.length) % slides.length;
+  slides[atual].hidden = false;
+}
+$('ant').onclick = () => girar(-1);
+$('prox').onclick = () => girar(1);
+
+// fecha os menus suspensos ao clicar fora ou em um link
+document.addEventListener('click', e => {
+  document.querySelectorAll('.topo details').forEach(d => {
+    if (!d.contains(e.target) || e.target.tagName === 'A') d.open = false;
+  });
+});

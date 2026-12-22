@@ -8,18 +8,16 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav>
-<a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#prova">Prova</a>
-</nav>
-
-<header>
-<h1>QG de<br>estudos</h1>
-<p>Exército da Cidade Grande. Estude, treine e passe na prova antes de vestir a farda.</p>
-<a class="btn" href="#radio">Começar instrução</a>
-</header>
-<div class="faixa" aria-hidden="true"><span>Selva! Disciplina, hierarquia e bom RP. Selva! Disciplina, hierarquia e bom RP. Selva! Disciplina, hierarquia e bom RP.</span></div>
-
-<main>
+<nav class="topo"><a href="#inicio">Início</a>
+<details><summary>Apostilas ▾</summary><div><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#conduta">Conduta</a></div></details>
+<details><summary>Operações ▾</summary><div><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a></div></details>
+<a href="#patentes">Patentes</a><a href="#grupos">Companhias</a><a class="entrar" href="#prova">Fazer prova</a></nav>
+<header id="inicio"><h1>Exército da<br>Cidade Grande</h1>
+<div class="carrossel"><a class="slide" href="#radio"><b>Apostila de modulação</b><span>Fale curto no rádio</span><em>Clique aqui</em></a><a class="slide" href="#paraquedas" hidden><b>Curso de paraquedismo</b><span>Treine o salto no simulador</span><em>Clique aqui</em></a><a class="slide" href="#prova" hidden><b>Prova do recruta</b><span>5 perguntas, mínimo 4 acertos</span><em>Clique aqui</em></a><button id="ant" aria-label="Anterior">←</button><button id="prox" aria-label="Próximo">→</button></div></header>
+<div class="largura" id="grupos"><h2 class="titulo">Companhias</h2>
+<p class="caixa">Amplie sua formação no EB. Cada especialidade abre caminho para novas convocações e promoções.</p>
+<div class="cards"><a class="card" href="#patrulha"><h3>Patrulhamento</h3><p>Saída, funções na viatura e regras da base.</p></a><a class="card" href="#paraquedas"><h3>Paraquedistas</h3><p>Salto autorizado, altura e pouso.</p></a><a class="card" href="#tiro"><h3>Atiradores</h3><p>Cobertura, pixel de parede e reflexo.</p></a></div>
+<div class="colunas"><aside><h2>Navegação rápida</h2><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#patentes">Patentes</a><a href="#prova">Prova</a></aside><main>
 <section id="radio">
 <h2>Modulação</h2>
 <p>Ordem da mensagem: quem chama, quem é chamado, mensagem e confirmação. Seja curto e nunca corte uma prioridade.</p>
@@ -105,7 +103,7 @@
 <p id="nota" aria-live="polite"></p>
 <button class="btn" id="refazer">Refazer prova</button>
 </section>
-</main>
+<section id="patentes"><h2>Patentes</h2><p>Carreira do aluno ao 1º Tenente.</p><ol><li>Aluno</li><li>Soldado</li><li>Cabo</li><li>3º Sargento</li><li>2º Sargento</li><li>1º Sargento</li><li>Subtenente</li><li>Aspirante</li><li>2º Tenente</li><li>1º Tenente</li></ol></section></main></div></div>
 <footer>Material de roleplay para GTA RP, sem vínculo com o Exército Brasileiro. As regras do servidor prevalecem.</footer>
 <script src="js/script.js"></script>
 </body>
