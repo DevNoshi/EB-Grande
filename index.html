@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QG de Estudos | EB Cidade Grande RP</title>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+<a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#prova">Prova</a>
+</nav>
+
+<header>
+<h1>QG de<br>estudos</h1>
+<p>Exército da Cidade Grande. Estude, treine e passe na prova antes de vestir a farda.</p>
+<a class="btn" href="#radio">Começar instrução</a>
+</header>
+<div class="faixa" aria-hidden="true"><span>Selva! Disciplina, hierarquia e bom RP. Selva! Disciplina, hierarquia e bom RP. Selva! Disciplina, hierarquia e bom RP.</span></div>
+
+<main>
+<section id="radio">
+<h2>Modulação</h2>
+<p>Ordem da mensagem: quem chama, quem é chamado, mensagem e confirmação. Seja curto e nunca corte uma prioridade.</p>
+<blockquote>“Central, Cabo Silva, QRV para patrulhamento. QSL?”</blockquote>
+<label for="placa">Digite uma placa ou nome para soletrar no rádio</label>
+<input id="placa" placeholder="Ex.: BRA2X" maxlength="20">
+<output id="fonetico" aria-live="polite">Aguardando transmissão…</output>
+</section>
+
+<section id="q">
+<h2>Códigos Q</h2>
+<label for="busca">Buscar código ou significado</label>
+<input id="busca" placeholder="Ex.: QTH ou localização">
+<ul id="lista"></ul>
+</section>
+
+<section id="patrulha">
+<h2>Patrulha</h2>
+<div class="grade">
+<div><h3>Saída</h3><p>Mínimo de um Cabo na viatura. Avise no rádio a equipe e o destino.</p></div>
+<div><h3>Funções</h3><p>Motorista dirige, o encarregado modula e decide, os demais observam os lados e a retaguarda.</p></div>
+<div><h3>Base</h3><p>Feche o portão ao passar. Sem farda ou viatura, identifique-se no rádio antes de entrar.</p></div>
+<div><h3>Veículos</h3><p>Motos, helicópteros e aviões somente com curso.</p></div>
+</div>
+</section>
+
+<section id="abordagem">
+<h2>Abordagem</h2>
+<ol>
+<li>Informe QTH, veículo e número de suspeitos.</li>
+<li>Posicione a viatura como cobertura. Um fala, os outros fazem a segurança.</li>
+<li>“Exército! Parado! Mãos onde eu possa ver!”</li>
+<li>Informe o motivo, reviste com /me e pergunte com /do.</li>
+<li>Consulte o documento. Libere ou dê voz de prisão.</li>
+</ol>
+<h3>Aviso de direitos</h3>
+<blockquote>“Você tem o direito de permanecer calado. Tudo o que disser poderá ser usado contra você. Você tem direito a um advogado e à assistência da sua família, e de saber quem está efetuando a sua prisão. Entendeu os seus direitos?”</blockquote>
+</section>
+
+<section id="paraquedas">
+<h2>Paraquedismo</h2>
+<p>Salte só com autorização e curso. Combine o ponto de pouso, abra com folga e avise ao tocar o solo. As teclas variam por servidor: confira as suas antes.</p>
+<div class="salto">
+<p>Simulador: abra entre <b>300 m e 150 m</b>.</p>
+<strong id="alt">1000 m</strong>
+<div class="barra"><i id="queda"></i></div>
+<button class="btn" id="saltar">Saltar</button>
+<p id="resSalto" aria-live="polite"></p>
+</div>
+</section>
+
+<section id="tiro">
+<h2>Tiro e cobertura</h2>
+<div class="grade">
+<div><h3>Disparo</h3><p>Rajadas curtas, mira no alvo certo e dedo fora do gatilho em área segura.</p></div>
+<div><h3>Cobertura</h3><p>Nunca fique no aberto. Recarregue protegido e avise a equipe.</p></div>
+<div><h3>Pixel de parede</h3><p>Usar a quina para expor o mínimo do corpo. Espie, atire e volte, mudando de posição.</p></div>
+<div><h3>Limite do pixel</h3><p>Atirar através da parede ou explorar falha do mapa é bug abuse. Siga a regra do servidor.</p></div>
+</div>
+<h3>Estande de reflexo</h3>
+<p>Acerte o máximo de alvos em 15 segundos.</p>
+<button class="btn" id="treinar">Iniciar treino</button>
+<p id="placar" aria-live="polite">Acertos: 0</p>
+<div id="estande"><button id="alvo" aria-label="Alvo" hidden></button></div>
+</section>
+
+<section id="conduta">
+<h2>Conduta</h2>
+<ul class="regras">
+<li><b>RDM:</b> matar sem motivo de RP.</li>
+<li><b>VDM:</b> usar veículo como arma.</li>
+<li><b>Metagaming:</b> usar informação de fora do jogo.</li>
+<li><b>Powergaming:</b> forçar ação sem chance de reação.</li>
+<li><b>Amor à vida:</b> valorize a vida do personagem.</li>
+<li><b>Hierarquia:</b> respeite e leve conflitos ao Alto-Comando ou à PE.</li>
+<li><b>Denúncia:</b> registre o que viu de errado e procure um superior.</li>
+</ul>
+</section>
+
+<section id="prova">
+<h2>Prova do recruta</h2>
+<div id="quiz"></div>
+<p id="nota" aria-live="polite"></p>
+<button class="btn" id="refazer">Refazer prova</button>
+</section>
+</main>
+<footer>Material de roleplay para GTA RP, sem vínculo com o Exército Brasileiro. As regras do servidor prevalecem.</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
