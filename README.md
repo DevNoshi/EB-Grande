@@ -28,29 +28,4 @@ Use o menu do topo ou a navegação rápida para trocar de assunto.
 | Hierarquia | Veja as patentes e busque militares por nome, ID ou patente. |
 | Contabilidade | Filtre por mês e tipo, veja totais e ranking e exporte em CSV. |
 
-## Administração (comando)
 
-1. Em **Hierarquia** ou **Contabilidade**, clique em **Entrar como ADM** e informe a senha. Peça a senha ao comando.
-2. Adicione, edite, exclua, promova ou rebaixe militares e lance os registros.
-3. Clique em **Baixar dados.json**.
-4. Substitua o `dados.json` na raiz do repositório e faça o commit.
-
-**Atenção**
-
-- Antes do passo 4, as alterações existem só no seu navegador.
-- **Descartar rascunho** apaga o que ainda não foi publicado.
-- Antes de editar, confira se não há rascunho antigo. Com mais de um ADM, combinem quem publica, para um não sobrescrever o outro.
-- A senha apenas esconde os botões e pode ser lida no código. Não reutilize uma senha pessoal.
-- O `dados.json` é público: registre somente nomes e IDs do jogo.
-
-## Executar no computador
-
-Abra a pasta no VS Code e use a extensão **Live Server**. Abrindo o `index.html` direto, o navegador pode não carregar o `dados.json`.
-
-## Publicar no GitHub Pages
-
-No repositório, vá em **Settings → Pages**, escolha **Deploy from a branch**, selecione a branch principal e a pasta `/ (root)` e salve.
-
-## Licença
-
-Veja o arquivo `LICENSE`.
