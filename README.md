@@ -26,6 +26,6 @@ Use o menu do topo ou a navegação rápida para trocar de assunto.
 | Paraquedas | Clique em **Saltar** e abra entre 300 m e 150 m. |
 | Estande de reflexo | Acerte o máximo de alvos em 15 segundos. |
 | Hierarquia | Veja as patentes e busque militares por nome, ID ou patente. |
-| Contabilidade | Filtre por mês e tipo, veja totais e ranking e exporte em CSV. |
+| Contabilidade | Função de ADM para controle de recrutamentos, cursos e outros trabalhos. |
 
 
