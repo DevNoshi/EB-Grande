@@ -6,6 +6,7 @@
 <title>QG de Estudos | EB Cidade Grande RP</title>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/divisoes.css">
 </head>
 <body>
 <nav class="topo"><a href="#inicio">Início</a>
@@ -17,7 +18,7 @@
 <div class="largura" id="grupos"><h2 class="titulo">Companhias</h2>
 <p class="caixa">Amplie sua formação no EB. Cada especialidade abre caminho para novas convocações e promoções.</p>
 <div class="cards"><a class="card" href="#patrulha"><h3>Patrulhamento</h3><p>Saída, funções na viatura e regras da base.</p></a><a class="card" href="#paraquedas"><h3>Paraquedistas</h3><p>Salto autorizado, altura e pouso.</p></a><a class="card" href="#tiro"><h3>Atiradores</h3><p>Cobertura, pixel de parede e reflexo.</p></a></div>
-<div class="colunas"><aside><h2>Navegação rápida</h2><a href="#simulador">▶ Simulador</a><a href="#regras">Regras internas</a><a href="#sequestro">Sequestro</a><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#patentes">Hierarquia</a><a href="#contabilidade">Contabilidade</a><a href="#prova">Prova</a></aside><main>
+<div class="colunas"><aside><h2>Navegação rápida</h2><a href="#simulador">▶ Simulador</a><a href="#regras">Regras internas</a><a href="#sequestro">Sequestro</a><a href="#radio">Modulação</a><a href="#q">Códigos Q</a><a href="#patrulha">Patrulha</a><a href="#abordagem">Abordagem</a><a href="#paraquedas">Paraquedas</a><a href="#tiro">Tiro</a><a href="#conduta">Conduta</a><a href="#patentes">Hierarquia</a><a href="#contabilidade">Contabilidade</a><a href="#divisoes">Subdivisões</a><a href="#prova">Prova</a></aside><main>
 <section id="regras"><h2>Regras internas</h2><p>Leitura obrigatória para toda a guarnição.</p><h3>🚫 Proibições</h3><ul class="regras"><li>Patrulhar sozinho: pelo menos um Cabo na viatura.</li><li>Puxar motos, helicópteros e aviões sem curso.</li><li>Deixar o portão aberto ao entrar ou sair. <b>Punição: advertência.</b></li><li>Brincadeiras de tiro ou atropelamento, dentro e fora do EB. <b>Punição: advertência e/ou rebaixamento.</b></li></ul><h3>✅ Obrigações</h3><ul class="regras"><li>Sem farda ou viatura, identifique-se e module na rádio antes de adentrar o perímetro.</li><li>Respeite a hierarquia. Em desentendimento, procure o Alto-Comando ou superiores da PE.</li><li>Respeite todos da guarnição. Seja o exemplo e mostre que merece a honraria máxima.</li><li>Viu algo errado? Registre e procure um superior. Não fique quieto!</li></ul></section><section id="simulador"><h2>Simulador de ocorrências</h2><p>Escolha uma ocorrência e responda pelo rádio.</p><div id="casos"></div><div id="log" aria-live="polite"></div><div id="opcoes"></div></section><section id="radio"><h2>Modulação</h2><ul class="regras"><li>Pense antes de falar e seja curto.</li><li>Aperte o botão, espere um segundo e fale.</li><li>Não interrompa outra transmissão, salvo em prioridade.</li><li>Rádio não é lugar de conversa, brincadeira ou discussão.</li><li>Em prioridade, os demais ficam em silêncio até a liberação.</li><li><b>Estrutura:</b> quem chama, quem é chamado, mensagem e confirmação.</li></ul><h3>Entrada em serviço</h3><blockquote>“QAP Central, iniciando código ZERO, qualquer QRR ou QRU, jogar o QTH na rede, QSL?”</blockquote><h3>Abordagem</h3><blockquote>“QAP Central, unidade em abordagem a um sedã preto, dois ocupantes, QTH praça central. QSL?”</blockquote><h3>Perseguição</h3><blockquote>“Prioridade! Unidade em acompanhamento a moto vermelha, QTI sentido porto, um ocupante armado. Solicito apoio.”</blockquote><h3>Militar ferido</h3><blockquote>“Prioridade! Militar ferido, QTH ponte sul. Solicito apoio e resgate imediato.”</blockquote><h3>Encerramento</h3><blockquote>“Central, unidade, QRT. Bom serviço a todos.”</blockquote><label for="placa">Digite uma placa ou nome para soletrar no rádio</label>
 <input id="placa" placeholder="Ex.: BRA2X" maxlength="20">
 <output id="fonetico" aria-live="polite">Aguardando transmissão…</output>
@@ -87,7 +88,47 @@ Provas (print ou vídeo):</pre></section>
 <div id="totais"></div>
 <form id="rForm" class="form" data-adm hidden><input type="date" id="rData" aria-label="Data" required><select id="rTipo" aria-label="Tipo"></select><input id="rPor" placeholder="Quem aplicou ou recrutou" aria-label="Responsável" required><input id="rAluno" placeholder="Aluno ou recruta" aria-label="Aluno" required><input id="rDet" placeholder="Curso ou observação" aria-label="Detalhe"><button class="btn">Salvar registro</button></form>
 <h3>Quem mais registrou</h3><ol id="ranking"></ol>
-<h3>Registros</h3><div class="rolar"><table><thead><tr><th>Data</th><th>Tipo</th><th>Responsável</th><th>Aluno</th><th>Detalhe</th><th data-adm hidden>Ações</th></tr></thead><tbody id="rLista"></tbody></table></div><p id="rVazio">Nenhum registro neste filtro.</p></div></section></main></div></div>
+<h3>Registros</h3><div class="rolar"><table><thead><tr><th>Data</th><th>Tipo</th><th>Responsável</th><th>Aluno</th><th>Detalhe</th><th data-adm hidden>Ações</th></tr></thead><tbody id="rLista"></tbody></table></div><p id="rVazio">Nenhum registro neste filtro.</p></div></section>
+<section id="divisoes"><h2>Subdivisões</h2><p>Comando e regras de cada subdivisão do EB.</p>
+<div class="divisoes">
+<article class="divisao">
+<div class="brasao"><span>Brasão</span><img src="imgs/brasoes/pe.png" alt="Brasão PE" onerror="this.remove()"></div>
+<h3>PE</h3>
+<dl><dt>Diretor</dt><dd>A definir</dd><dt>Vice-diretor</dt><dd>A definir</dd></dl>
+<a class="btn" href="docs/regras-pe.pdf" target="_blank" rel="noopener">Abrir regras</a>
+</article>
+<article class="divisao">
+<div class="brasao"><span>Brasão</span><img src="imgs/brasoes/ghost.png" alt="Brasão GHOST" onerror="this.remove()"></div>
+<h3>GHOST</h3>
+<dl><dt>Diretor</dt><dd>A definir</dd><dt>Vice-diretor</dt><dd>A definir</dd></dl>
+<a class="btn" href="docs/regras-ghost.pdf" target="_blank" rel="noopener">Abrir regras</a>
+</article>
+<article class="divisao">
+<div class="brasao"><span>Brasão</span><img src="imgs/brasoes/udr.png" alt="Brasão UDR" onerror="this.remove()"></div>
+<h3>UDR</h3>
+<dl><dt>Diretor</dt><dd>A definir</dd><dt>Vice-diretor</dt><dd>A definir</dd></dl>
+<a class="btn" href="docs/regras-udr.pdf" target="_blank" rel="noopener">Abrir regras</a>
+</article>
+<article class="divisao">
+<div class="brasao"><span>Brasão</span><img src="imgs/brasoes/guarita.png" alt="Brasão GUARITA" onerror="this.remove()"></div>
+<h3>GUARITA</h3>
+<dl><dt>Diretor</dt><dd>A definir</dd><dt>Vice-diretor</dt><dd>A definir</dd></dl>
+<a class="btn" href="docs/regras-guarita.pdf" target="_blank" rel="noopener">Abrir regras</a>
+</article>
+<article class="divisao">
+<div class="brasao"><span>Brasão</span><img src="imgs/brasoes/fab.png" alt="Brasão FAB" onerror="this.remove()"></div>
+<h3>FAB</h3>
+<dl><dt>Diretor</dt><dd>A definir</dd><dt>Vice-diretor</dt><dd>A definir</dd></dl>
+<a class="btn" href="docs/regras-fab.pdf" target="_blank" rel="noopener">Abrir regras</a>
+</article>
+<article class="divisao">
+<div class="brasao"><span>Brasão</span><img src="imgs/brasoes/gtm.png" alt="Brasão GTM" onerror="this.remove()"></div>
+<h3>GTM</h3>
+<dl><dt>Diretor</dt><dd>A definir</dd><dt>Vice-diretor</dt><dd>A definir</dd></dl>
+<a class="btn" href="docs/regras-gtm.pdf" target="_blank" rel="noopener">Abrir regras</a>
+</article>
+</div></section>
+</main></div></div>
 <footer>Material de roleplay para GTA RP, sem vínculo com o Exército Brasileiro. As regras do servidor prevalecem.</footer>
 <script src="js/script.js"></script>
 <script type="module" src="js/gestao.js"></script>

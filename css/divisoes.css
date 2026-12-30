@@ -1,0 +1,8 @@
+.divisoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.divisao{display:flex;flex-direction:column;background:var(--f);border:1px solid var(--v);border-top:5px solid var(--a);border-radius:12px;padding:16px;text-align:center}
+.brasao{position:relative;display:grid;place-items:center;height:200px;margin-bottom:10px;background:radial-gradient(circle,#36421f,transparent 70%)}
+.brasao img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--f)}
+.divisao dl{margin-bottom:14px}
+.divisao dt{color:var(--a);font-size:.9rem}
+.divisao dd{margin-bottom:6px}
+.divisao .btn{margin:auto 0 0}
