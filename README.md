@@ -28,4 +28,6 @@ Use o menu do topo ou a navegação rápida para trocar de assunto.
 | Hierarquia | Veja as patentes e busque militares por nome, ID ou patente. |
 | Contabilidade | Função de ADM para controle de recrutamentos, cursos e outros trabalhos. |
 
+## Acesso ADM
 
+O login e os dados usam Firebase. A configuração fica em `js/firebase-config.js` e as regras de acesso em `firestore.rules`.
