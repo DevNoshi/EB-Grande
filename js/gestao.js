@@ -1,7 +1,7 @@
 // Hierarquia e contabilidade. Dados publicados: dados.json (raiz do projeto).
 (() => {
 const SENHA = 'selva2026'; // troque aqui
-const PATENTES = ['Comando','Subcomando','Coronel','Tenente-Coronel','Major','Capitão','1º Tenente','2º Tenente','Aspirante','Subtenente','1º Sargento','2º Sargento','3º Sargento','Cabo','Soldado','Recruta'];
+const PATENTES = ['Marechal','General de Exército','General de Divisão','General de Brigada','Coronel','Tenente-Coronel','Major','Capitão','1º Tenente','2º Tenente','Aspirante','Subtenente','1º Sargento','2º Sargento','3º Sargento','Cabo','Soldado','Recruta'];
 const TIPOS = ['Recrutamento','Curso aplicado','Promoção','Outro'];
 const $ = id => document.getElementById(id);
 const el = (tag, txt = '', cls = '') => Object.assign(document.createElement(tag), { textContent: txt, className: cls });
